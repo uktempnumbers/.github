@@ -1,4 +1,4 @@
-## UK Temp Number – Receive SMS Online Instantly & for Free
+## [UK Temp Number](https://freereceivesms.top/) – Receive SMS Online Instantly & for Free
 
 A [**UK temp number**](https://freereceivesms.top/) is the easiest way to receive SMS online without using your personal phone number. With a temporary UK number, you can stay anonymous, protect your privacy, and complete SMS verification quickly and securely. Our service allows you to receive SMS from UK numbers directly in your browser — no SIM card, no registration, and no hidden fees.
 
