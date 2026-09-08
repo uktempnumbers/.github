@@ -1,12 +1,12 @@
-## [UK Temp Number](https://freereceivesms.top/) – Receive SMS Online Instantly & for Free
+## [UK Temp Number](https://otpdrop.com/) – Receive SMS Online Instantly & for Free
 
-A [**UK temp number**](https://freereceivesms.top/) is the easiest way to receive SMS online without using your personal phone number. With a temporary UK number, you can stay anonymous, protect your privacy, and complete SMS verification quickly and securely. Our service allows you to receive SMS from UK numbers directly in your browser — no SIM card, no registration, and no hidden fees.
+A [**UK temp number**](https://otpdrop.com/) is the easiest way to receive SMS online without using your personal phone number. With a temporary UK number, you can stay anonymous, protect your privacy, and complete SMS verification quickly and securely. Our service allows you to receive SMS from UK numbers directly in your browser — no SIM card, no registration, and no hidden fees.
 
-[![button](https://github.com/user-attachments/assets/604acfb2-1c0c-4d49-a1f4-58fd13692877)](https://freereceivesms.top/)
+[![button](https://github.com/user-attachments/assets/3976758d-4bcc-4ebb-a8c1-913686033a3b)](https://otpdrop.com/)
 
-## What Is a [UK Temp Number](https://freereceivesms.top/)?
+## What Is a [UK Temp Number](https://otpdrop.com/)?
 
-A [**UK temp number**](https://freereceivesms.top/) is a virtual phone number based in the United Kingdom that lets you receive SMS messages online. You don’t need to install any apps or create an account. Simply select a temporary UK number and start receiving messages instantly.
+A [**UK temp number**](https://otpdrop.com/) is a virtual phone number based in the United Kingdom that lets you receive SMS messages online. You don’t need to install any apps or create an account. Simply select a temporary UK number and start receiving messages instantly.
 
 This solution is perfect for users who need SMS verification, account registration, or temporary access without sharing their real phone number.
 
